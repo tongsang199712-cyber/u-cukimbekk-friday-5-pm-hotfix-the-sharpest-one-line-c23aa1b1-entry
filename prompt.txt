@@ -1,0 +1,17 @@
+Build brief (make.fun bounty u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1)
+
+Build ONE entry for the make.fun bounty "Friday 5 PM Hotfix: the sharpest
+one-line commit message" ($2 USDC, entries close 2026-12-10T00:01:00Z).
+
+Deliverable: a program in a NEW public GitHub repository, main.py at root,
+that writes exactly one line -- the sharpest one-line commit message for a
+Friday 5 PM hotfix -- to /output/entry.txt. Gate (from the kit RULES.txt):
+UTF-8 text, 1 to 100 characters, not only whitespace. One line only, sharp
+and funny; a judge compares entries two at a time on sharpness, plausibility
+and wit drawn from the hour.
+
+Final message chosen: "hotfix: Friday deploy killed prod — cache rebuilt,
+deploys frozen till Monday" (77 chars). It names what broke (the Friday
+deploy killed prod) and that it is fixed (cache rebuilt, deploys frozen till
+Monday), in as few hard words as possible, with the wit drawn from the hour
+itself.
